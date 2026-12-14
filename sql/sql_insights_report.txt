@@ -1,0 +1,65 @@
+
+=== 1. OVERVIEW & AVERAGE ORDER VALUE (AOV) ===
+ total_orders  unique_customers  total_revenue  avg_order_value
+        96478             93358    15419773.75           159.83
+
+
+=== 2. REPEAT CUSTOMERS VS ONE-TIME CUSTOMERS ===
+    customer_type  customers_count  customer_pct  total_spend  revenue_pct
+One-Time Customer            90557          97.0  14555586.29         94.4
+  Repeat Customer             2801           3.0    864187.46          5.6
+
+
+=== 3. TOP 10 PRODUCT CATEGORIES BY REVENUE ===
+             category  orders_count    revenue  avg_order_val
+        health_beauty          8647 1412089.53         163.30
+        watches_gifts          5495 1264333.12         230.09
+       bed_bath_table          9272 1225209.26         132.14
+       sports_leisure          7530 1118256.91         148.51
+computers_accessories          6530 1032723.77         158.15
+      furniture_decor          6307  880329.92         139.58
+           housewares          5743  758392.25         132.06
+           cool_stuff          3559  691680.89         194.35
+                 auto          3810  669454.75         175.71
+         garden_tools          3448  567145.68         164.49
+
+
+=== 4. PURCHASE PATTERNS - TOP DAYS & HOURS ===
+day_of_week  order_hour  orders_count   revenue
+    Tuesday          14          1095 179891.16
+     Monday          21          1083 174585.00
+     Monday          14          1063 177186.42
+     Monday          16          1060 169740.79
+    Tuesday          16          1059 169304.69
+     Monday          11          1052 167903.67
+     Monday          15          1047 170009.13
+   Thursday          16          1042 166679.04
+  Wednesday          11          1030 162337.35
+  Wednesday          14          1027 175341.81
+
+
+=== 5. MONTHLY REVENUE TREND ===
+order_month  orders_count    revenue
+    2016-09             1     143.46
+    2016-10           265   46490.66
+    2016-12             1      19.62
+    2017-01           750  127482.37
+    2017-02          1653  271239.32
+    2017-03          2546  414330.95
+    2017-04          2303  390812.40
+    2017-05          3546  566851.40
+    2017-06          3135  490050.37
+    2017-07          3872  566299.08
+    2017-08          4193  645832.36
+    2017-09          4150  701077.49
+    2017-10          4478  751117.01
+    2017-11          7289 1153364.20
+    2017-12          5513  843078.29
+    2018-01          7069 1077887.46
+    2018-02          6555  966168.41
+    2018-03          7003 1120598.24
+    2018-04          6798 1132878.93
+    2018-05          6749 1128774.52
+    2018-06          6099 1011978.29
+    2018-07          6159 1027807.28
+    2018-08          6351  985491.64
